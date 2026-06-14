@@ -1,0 +1,48 @@
+
+a) ¿Qué atributos deberían ser private y por qué?
+
+Todo los atributos (nombre, salario, edad y contrasena) deberían ser private.
+De esta manera se protege la información y se evita que pueda modificarse directamente desde fuera de la clase.
+
+b) ¿El setter tiene validación? ¿Qué pasa si s = -5000?
+
+No tiene validación.
+Si s = -5000, el salario se guardará como un valor negativo, lo cual no tiee sentido para un empleado.
+
+c) ¿getSalario debería ser const? ¿Por qué?
+
+Sí.
+Porque unicamente devuelve el salario y no modifica ningún dato del objeto.
+
+Ejemplo:
+double getSalario() const { return salario; }
+
+d) ¿contrasena debería tener getter? ¿Y setter? ¿Por qué?
+
+No deberia tener getter porque expondría información sensible.
+Sí podría tener setter para permitir cambiar la contraseña de forma controlada.
+
+Versión corregida:
+
+class Empleado {
+private:
+    string nombre;
+    double salario;
+    int edad;
+    string contrasena;
+
+public:
+    void setSalario(double s) {
+        if (s >= 0)
+            salario = s;
+    }
+
+    double getSalario() const {
+        return salario;
+    }
+
+    void setContrasena(string c) {
+        contrasena = c;
+    }
+};
+

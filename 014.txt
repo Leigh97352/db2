@@ -1,0 +1,20 @@
+
+RESUELVE A MANO
+
+Línea 1: 120 km/h
+
+Línea 2: 0 m/s
+
+Línea 3: 0 km/h
+
+Explicación:
+
+El constructor valida que la velocidad no sea negativa. Si el valor
+recibido es menor que 0, se guarda 0.
+
+Por eso: - v1 guarda 120 porque 120 >= 0. - v2 guarda 0 porque -50 <
+0. - v3 guarda 0 porque 0 >= 0.
+
+Salida esperada:
+
+120 km/h 0 m/s 0 km/h

@@ -1,0 +1,22 @@
+
+a)  ¿Cuál es la diferencia entre llamar areaCirculo(5.0) y crear un
+    Circulo con radio=5 y llamar c.area()?
+
+La diferencia es que en la versión A el radio se pasa como parámetro a
+la función. En la versión B el radio se guarda dentro del objeto y los
+métodos lo utilizan directamente.
+
+b)  Si tienes 100 círculos distintos, ¿cuál versión es más fácil de
+    manejar? ¿Por qué?
+
+La versión con clases es más fácil de manejar cuando existen muchos
+círculos, porque cada objeto guarda su propio radio y sus métodos
+trabajan con esos datos.
+
+c)  ¿Qué pasa en la versión A si necesitas pasar el radio a 10 funciones
+    distintas?
+
+En la versión A hay que pasar el radio a cada función que lo necesite.
+Si son muchas funciones, se repite mucho código y es más fácil cometer
+errores. En la versión B el radio se almacena una sola vez dentro del
+objeto y todos los métodos pueden utilizarlo.

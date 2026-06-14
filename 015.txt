@@ -1,0 +1,21 @@
+
+TRAZA A MANO
+
+A creado.
+B creado.
+C creado.
+C destruido.
+B destruido.
+A destruido.
+
+Explicación:
+
+Los objetos se crean en el orden en que son declarados:
+1. Se crea A.
+2. Se crea B.
+3. Se crea C.
+
+Los destructores se ejecutan cuando cada objeto sale de su bloque, por lo que se destruyen en orden inverso:
+1. C se destruye primero.
+2. B se destruye después.
+3. A se destruye al salir de main().

@@ -1,0 +1,14 @@
+uando se crea un objeto de la clsase Derivada, primero se ejecuta
+el constructor de la clase Base y después el constructor de la clase
+Derivada.
+
+Cuando el objeto se destruye al terminar el programa, ocurre lo
+contrario: primero se ejecuta el destructor de la clase Derivada y
+después el destructors de la clase Base.
+
+Salida esperada:
+
+Línea 1: Base creada
+Línea 2: Derivada creada
+Línea 3: Derivada destruida
+Línea 4: Base destruida

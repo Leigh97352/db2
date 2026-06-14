@@ -1,0 +1,36 @@
+
+RESUELTO A MANO
+
+Línea A:
+NO compila.
+Porque getDoble() es un método const y no puede modificar el atributo contenido.
+
+Línea B:
+Sí compila.
+Porque solamente devuelve el valor de contenido y no lo modifica.
+
+Línea C:
+Sí compila.
+Porque getContenido() es un método const y puede llamarse sobre un objeto normal.
+
+Línea D:
+Sí compila.
+Porque c no es constante y puede usar setContenido().
+
+Línea E:
+Sí compila.
+Porque fija es un objeto const y getContenido() también es const.
+
+Línea F:
+NO compila.
+Porque fija es un objeto const y setContenido() modifica el objeto.
+
+
+A -> NO compila
+B -> Sí compila
+C -> Sí compila
+D -> Sí compila
+E -> Sí compila
+F -> NO compila
+
+
